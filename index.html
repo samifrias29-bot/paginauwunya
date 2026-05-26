@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+  <style>
+
+    /* CENTRAR BOTÓN */
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    /* ESTILO DEL BOTÓN */
+    #miBoton {
+      background-color: blue;
+      color: white;
+      padding: 20px 40px;
+      font-size: 24px;
+      border: none;
+      cursor: pointer;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <button id="miBoton">Tocame</button>
+
+  <script>
+    const boton = document.getElementById("miBoton");
+
+    boton.onclick = function () {
+
+      // rojo al tocar
+      this.style.backgroundColor = "red";
+
+      // alerta
+      alert("hola putito");
+
+      // volver a azul después de 2 segundos
+      setTimeout(() => {
+        this.style.backgroundColor = "blue";
+      }, 2000);
+
+    };
+  </script>
+
+</body>
+
+</html>
